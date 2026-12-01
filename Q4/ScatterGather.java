@@ -1,4 +1,4 @@
-package Q4;
+//package Q4;
 import java.util.Arrays;
 import mpi.MPI;
 
@@ -53,7 +53,7 @@ public class ScatterGather
                 System.out.println("Doubled:  " + Arrays.toString(result));
             }
         }
-        
+
         finally 
         {
             MPI.Finalize();
