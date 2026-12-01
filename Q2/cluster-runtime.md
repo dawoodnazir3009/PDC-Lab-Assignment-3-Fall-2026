@@ -27,3 +27,5 @@ The Windows daemon script operates on the local host. On a Windows cluster, run 
 | `mpjstatus machines` | Reports daemon status. |
 | `mpjclean machines` | Cleans Java processes and can affect other Java jobs on those hosts. |
 | `mpjhalt machines` | Stops the daemons. |
+
+## JVM settings and application arguments
