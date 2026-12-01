@@ -14,3 +14,9 @@ Start four ranks and set rank 0 as the root. Rank 0 fills an array with the inte
 
 
 Every rank in the communicator calls Scatter, then Gather, using the same root. The root alone fills the input and prints the gathered result. Each rank runs the same local doubling loop.
+
+
+
+
+
+## The nine arguments
