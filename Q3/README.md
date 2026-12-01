@@ -32,3 +32,5 @@ Use `HelloWorld.java` from Q1 as a reference for initialization, rank, size, and
 
 1. Initialize MPI and check that the world size is 2. If it differs, have rank 0 print a message and let all ranks finalize without exchanging messages.
 
+
+2. Allocate an `int[1]` on each rank. Rank 0 starts with value 0. For both methods, use buffer offset 0, element count 1, and type `MPI.INT`. Use a fixed tag for each direction, such as 0 for the ping and 1 for the reply.
