@@ -22,3 +22,5 @@ Point-to-point communication involves a sender and receiver. A collective operat
 - `MPI_COMM_WORLD` contains all ranks started for the job.
 - `MPI_COMM_SELF` contains only the calling rank.
 - `MPI_COMM_NULL` is the null communicator handle. It has no usable group of ranks.
+
+## Implement the exchange
