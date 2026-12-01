@@ -3,3 +3,4 @@
 ## How the data moves
 Start four ranks and set rank 0 as the root. Rank 0 fills an array with the integers 1 through 16. Scatter divides that array into four consecutive blocks and gives one block to each rank, including rank 0. Each rank doubles its own four values. Gather takes one block from each rank and places it in rank order into a separate 16-element array on rank 0.
 
+| Rank | Values received | Values after doubling |
