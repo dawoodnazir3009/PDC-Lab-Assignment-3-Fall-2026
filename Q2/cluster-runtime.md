@@ -11,3 +11,8 @@ mpjdaemon.bat -status
 mpjrun.bat -np 2 -dev niodev -machinesfile machines -Xms64m -Xmx256m HelloWorld q2-demo
 mpjdaemon.bat -halt
 ```
+
+
+
+
+The Windows daemon script operates on the local host. On a Windows cluster, run the daemon commands on each participating host. The application's shutdown messages refer to the ranks. The daemon stays available until halted.
