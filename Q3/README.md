@@ -14,3 +14,11 @@
 | Exit | `MPI_FINALIZE` / `MPI.Finalize()` | Shuts down MPI after communication is complete. |
 
 Point-to-point communication involves a sender and receiver. A collective operation such as broadcast involves every rank in its communicator, and all of them must participate in the expected order.
+
+
+
+
+
+- `MPI_COMM_WORLD` contains all ranks started for the job.
+- `MPI_COMM_SELF` contains only the calling rank.
+- `MPI_COMM_NULL` is the null communicator handle. It has no usable group of ranks.
