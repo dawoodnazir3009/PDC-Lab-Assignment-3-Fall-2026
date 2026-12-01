@@ -42,3 +42,6 @@ Use `HelloWorld.java` from Q1 as a reference for initialization, rank, size, and
 
 
 The first exchange sends 0 and returns 1. The last exchange sends 9 and returns 10. If rank 0 prints each reply, you should see 1 through 10.
+
+
+## Run and capture evidence
