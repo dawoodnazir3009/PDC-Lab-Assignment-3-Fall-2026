@@ -47,6 +47,12 @@ public class ScatterGather
                 result, 0, blockSize, MPI.INT, root
             );
 
+            if (rank == root)
+            {
+                System.out.println("Original: " + Arrays.toString(input));
+                System.out.println("Doubled:  " + Arrays.toString(result));
+            }
+
 
 
         }
