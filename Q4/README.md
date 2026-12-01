@@ -27,3 +27,4 @@ Both methods use the argument order shown below. Counts and offsets are measured
 | Argument | Scatter | Gather |
 | --- | --- | --- |
 | sendbuf | The root's 16-element input array | The calling rank's four doubled values |
+| sendoffset | 0, the start of the root input | 0, the start of the local block |
