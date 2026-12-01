@@ -9,5 +9,7 @@ public class HelloWorld
         int rank = MPI.COMM_WORLD.Rank();
         int size = MPI.COMM_WORLD.Size();
 
+        System.out.println("Hello World from rank " + rank + " of " + size);
+
     }
 }
