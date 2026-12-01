@@ -41,9 +41,12 @@ public class PingPong
                     MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 0, replyTag);
                 } while (counter[0] < limit);
 
-
-
+            }
+        } 
+        finally 
+        {
+            MPI.Finalize();
+        }
     }
 
-    
 }
