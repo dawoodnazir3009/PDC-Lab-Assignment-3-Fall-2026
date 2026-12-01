@@ -42,6 +42,11 @@ public class ScatterGather
                 local[i] *= 2;
             }
 
+            MPI.COMM_WORLD.Gather(
+                local, 0, blockSize, MPI.INT,
+                result, 0, blockSize, MPI.INT, root
+            );
+
 
 
         }
