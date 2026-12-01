@@ -23,6 +23,16 @@ public class PingPong
             final int pingTag = 0;
             final int replyTag = 1;
             int[] counter = {0};
+            if (rank == 0) 
+            {
+                do 
+                {
+                    MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 1, pingTag);
+                    MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 1, replyTag);
+                    System.out.println("Rank 0 received " + counter[0]);
+                }
+                while (counter[0] < limit);
+            } 
 
 
 
