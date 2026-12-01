@@ -21,3 +21,6 @@
 4. Under **Linker → General → Additional Library Directories**, add the SDK library directory for your build architecture, such as `Lib\x64`. Under **Linker → Input → Additional Dependencies**, add `msmpi.lib`.
 
 5. Add the JNI C sources and headers from `C:\mpj\src\mpjdev\natmpjdev\lib` to the project. These C sources implement the native methods used by MPJ Express's Java classes.
+
+
+6. Build the project and copy the resulting `nativempjdev.dll` to `C:\mpj\lib` on each participating Windows host. The native launch script uses `mpiexec` and sets Java's library search path to this folder.
