@@ -46,3 +46,10 @@ In `C:\mpj\conf\mpjexpress.conf`, the default settings are `OFF`. Set the releva
 | `mpjexpress.mpjrun.loglevel` | Job launcher |
 | `mpjexpress.mpi.loglevel` | Core MPI library |
 | `mpjexpress.mpjdaemon.loglevel` | Background daemon |
+
+
+
+Restart the daemon after changing its logging setting, launch a new job, and inspect the MPJ Express `logs` directory.
+
+
+
