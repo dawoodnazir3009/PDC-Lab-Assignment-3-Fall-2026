@@ -36,3 +36,5 @@ Use `HelloWorld.java` from Q1 as a reference for initialization, rank, size, and
 2. Allocate an `int[1]` on each rank. Rank 0 starts with value 0. For both methods, use buffer offset 0, element count 1, and type `MPI.INT`. Use a fixed tag for each direction, such as 0 for the ping and 1 for the reply.
 3. Rank 0 sends the current value to rank 1, receives the reply, and prints it. Repeat until the reply is 10.
 4. Rank 1 receives from rank 0, increments the value, and sends it back. Exit the loop **after sending** the value 10. Rank 0 needs that last reply to stop.
+5. Both ranks call `MPI.Finalize()`. Keep the receive and send order complementary so each receive has a matching send.
+
