@@ -9,3 +9,8 @@ Start four ranks and set rank 0 as the root. Rank 0 fills an array with the inte
 | 1 | 5, 6, 7, 8 | 10, 12, 14, 16 |
 | 2 | 9, 10, 11, 12 | 18, 20, 22, 24 |
 | 3 | 13, 14, 15, 16 | 26, 28, 30, 32 |
+
+
+
+
+Every rank in the communicator calls Scatter, then Gather, using the same root. The root alone fills the input and prints the gathered result. Each rank runs the same local doubling loop.
