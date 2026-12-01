@@ -15,9 +15,11 @@ public class ScatterGather
             final int blockSize = 4;
             if (size != 4) 
             {
-                if (rank == root) {
+                if (rank == root)
+                {
                     System.out.println("Run ScatterGather with exactly four processes.");
                 }
+                return;
 
             }
 
