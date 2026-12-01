@@ -5,3 +5,9 @@
 The `machines` file is plain text, with one reachable hostname or IP address per line. Your test used `localhost` in `Q2\bin\machines`. For multiple nodes, list each participating host.
 
 From `Q2\bin`, where you compiled `HelloWorld.class`, the sequence is:
+```powershell
+mpjdaemon.bat -boot
+mpjdaemon.bat -status
+mpjrun.bat -np 2 -dev niodev -machinesfile machines -Xms64m -Xmx256m HelloWorld q2-demo
+mpjdaemon.bat -halt
+```
