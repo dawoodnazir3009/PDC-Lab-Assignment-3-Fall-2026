@@ -11,5 +11,6 @@ public class HelloWorld
 
         System.out.println("Hello World from rank " + rank + " of " + size);
 
+        MPI.Finalize();
     }
 }
