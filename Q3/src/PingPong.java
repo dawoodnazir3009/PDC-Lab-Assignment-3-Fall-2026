@@ -32,7 +32,14 @@ public class PingPong
                     System.out.println("Rank 0 received " + counter[0]);
                 }
                 while (counter[0] < limit);
-            } 
+            }
+            else
+            {
+                do {
+                    MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, pingTag);
+                    counter[0]++;
+                    MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 0, replyTag);
+                } while (counter[0] < limit);
 
 
 
