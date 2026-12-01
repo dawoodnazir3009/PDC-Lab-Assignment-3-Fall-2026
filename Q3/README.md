@@ -13,3 +13,4 @@
 | Exchange data | `MPI_RECV` / `MPI.COMM_WORLD.Recv(...)` | Receives a matching message from a source rank. |
 | Exit | `MPI_FINALIZE` / `MPI.Finalize()` | Shuts down MPI after communication is complete. |
 
+Point-to-point communication involves a sender and receiver. A collective operation such as broadcast involves every rank in its communicator, and all of them must participate in the expected order.
