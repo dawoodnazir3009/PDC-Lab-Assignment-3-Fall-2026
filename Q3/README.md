@@ -1,3 +1,15 @@
 ﻿# Question 3 Two Rank Ping Pong
 
 ## MPI lifecycle and routines
+
+
+
+| Stage | Routine | Role |
+| --- | --- | --- |
+| Initialize | `MPI_INIT` / `MPI.Init(args)` | Starts the MPI environment. |
+| Identify ranks | `MPI_COMM_SIZE` / `MPI.COMM_WORLD.Size()` | Gives the number of ranks in the communicator. This program requires exactly two. |
+| Identify ranks | `MPI_COMM_RANK` / `MPI.COMM_WORLD.Rank()` | Gives the current rank's index in the communicator. |
+| Exchange data | `MPI_SEND` / `MPI.COMM_WORLD.Send(...)` | Sends a message to a specified destination rank. |
+| Exchange data | `MPI_RECV` / `MPI.COMM_WORLD.Recv(...)` | Receives a matching message from a source rank. |
+| Exit | `MPI_FINALIZE` / `MPI.Finalize()` | Shuts down MPI after communication is complete. |
+
