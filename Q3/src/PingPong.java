@@ -43,6 +43,7 @@ public class PingPong
 
             }
         } 
+        
         finally 
         {
             MPI.Finalize();
