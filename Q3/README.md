@@ -1,1 +1,1 @@
-﻿# Q3 - Two-Rank Ping-Pong
+﻿## Q3 - Two-Rank Ping-Pong
