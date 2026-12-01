@@ -19,6 +19,11 @@ public class PingPong
                 return;
             }
 
+            final int limit = 10;
+            final int pingTag = 0;
+            final int replyTag = 1;
+            int[] counter = {0};
+
 
 
     }
