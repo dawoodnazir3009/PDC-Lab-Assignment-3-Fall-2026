@@ -19,3 +19,5 @@
 3. Under **C/C++ → General → Additional Include Directories**, add the JDK's `include` and `include\win32` folders and the MS-MPI SDK's `Include` folder. These provide `jni.h`, `jni_md.h`, and `mpi.h`.
 
 4. Under **Linker → General → Additional Library Directories**, add the SDK library directory for your build architecture, such as `Lib\x64`. Under **Linker → Input → Additional Dependencies**, add `msmpi.lib`.
+
+5. Add the JNI C sources and headers from `C:\mpj\src\mpjdev\natmpjdev\lib` to the project. These C sources implement the native methods used by MPJ Express's Java classes.
