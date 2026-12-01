@@ -20,3 +20,6 @@ Every rank in the communicator calls Scatter, then Gather, using the same root. 
 
 
 ## The nine arguments
+
+
+Both methods use the argument order shown below. Counts and offsets are measured in elements for this integer-array example.
