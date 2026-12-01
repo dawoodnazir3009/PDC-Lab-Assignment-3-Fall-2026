@@ -35,3 +35,6 @@ The Windows daemon script operates on the local host. On a Windows cluster, run 
 
 
 ## Logging
+
+
+In `C:\mpj\conf\mpjexpress.conf`, the default settings are `OFF`. Set the relevant property to `DEBUG` on the hosts running that component.
