@@ -49,6 +49,7 @@ In `C:\mpj\conf\mpjexpress.conf`, the default settings are `OFF`. Set the releva
 
 
 
+
 Restart the daemon after changing its logging setting, launch a new job, and inspect the MPJ Express `logs` directory.
 
 
