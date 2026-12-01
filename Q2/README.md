@@ -1,4 +1,4 @@
-﻿## \##Q2 - Cluster Setup and Native MPI
+﻿## Q2 - Cluster Setup and Native MPI
 
-\## Communication Devices
+### Communication Devices
 
