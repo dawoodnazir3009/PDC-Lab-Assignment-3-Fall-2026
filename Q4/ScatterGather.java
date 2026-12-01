@@ -37,6 +37,10 @@ public class ScatterGather
                 input, 0, blockSize, MPI.INT,
                 local, 0, blockSize, MPI.INT, root
             );
+            for (int i = 0; i < local.length; i++)
+            {
+                local[i] *= 2;
+            }
 
 
 
