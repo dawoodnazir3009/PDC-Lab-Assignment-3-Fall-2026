@@ -16,3 +16,14 @@ mpjdaemon.bat -halt
 
 
 The Windows daemon script operates on the local host. On a Windows cluster, run the daemon commands on each participating host. The application's shutdown messages refer to the ranks. The daemon stays available until halted.
+
+
+
+## Unix cluster commands
+
+| Command | Action on the hosts listed in the file |
+| --- | --- |
+| `mpjboot machines` | Starts the daemons through SSH. |
+| `mpjstatus machines` | Reports daemon status. |
+| `mpjclean machines` | Cleans Java processes and can affect other Java jobs on those hosts. |
+| `mpjhalt machines` | Stops the daemons. |
