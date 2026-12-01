@@ -11,6 +11,7 @@ public class ScatterGather
         {
             int rank = MPI.COMM_WORLD.Rank();
             int size = MPI.COMM_WORLD.Size();
+            final int root = 0;
 
 
         }
