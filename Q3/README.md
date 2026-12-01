@@ -38,3 +38,7 @@ Use `HelloWorld.java` from Q1 as a reference for initialization, rank, size, and
 4. Rank 1 receives from rank 0, increments the value, and sends it back. Exit the loop **after sending** the value 10. Rank 0 needs that last reply to stop.
 5. Both ranks call `MPI.Finalize()`. Keep the receive and send order complementary so each receive has a matching send.
 
+
+
+
+The first exchange sends 0 and returns 1. The last exchange sends 9 and returns 10. If rank 0 prints each reply, you should see 1 through 10.
