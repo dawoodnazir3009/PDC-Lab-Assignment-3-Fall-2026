@@ -53,11 +53,10 @@ public class ScatterGather
                 System.out.println("Doubled:  " + Arrays.toString(result));
             }
         }
+        
         finally 
         {
             MPI.Finalize();
         }
-
     }
-    
 }
