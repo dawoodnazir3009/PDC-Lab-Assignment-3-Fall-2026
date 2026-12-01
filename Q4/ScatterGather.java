@@ -33,6 +33,10 @@ public class ScatterGather
                     input[i] = i + 1;
                 }
             }
+            MPI.COMM_WORLD.Scatter(
+                input, 0, blockSize, MPI.INT,
+                local, 0, blockSize, MPI.INT, root
+            );
 
 
 
