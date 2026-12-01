@@ -26,6 +26,14 @@ public class ScatterGather
             int[] local = new int[blockSize];
             int[] result = new int[size * blockSize];
 
+            if (rank == root)
+            {
+                for (int i = 0; i < input.length; i++)
+                {
+                    input[i] = i + 1;
+                }
+            }
+
 
 
         }
