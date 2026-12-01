@@ -20,8 +20,12 @@ public class ScatterGather
                     System.out.println("Run ScatterGather with exactly four processes.");
                 }
                 return;
-
             }
+
+            int[] input = new int[size * blockSize];
+            int[] local = new int[blockSize];
+            int[] result = new int[size * blockSize];
+
 
 
         }
