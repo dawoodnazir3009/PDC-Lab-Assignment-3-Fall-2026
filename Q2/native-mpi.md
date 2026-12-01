@@ -17,3 +17,5 @@
 
 2. Create an **Empty Project** in Visual Studio. In the project properties, set **Configuration Type** to **Dynamic Library (.dll)** and **Target Name** to `nativempjdev`.
 3. Under **C/C++ → General → Additional Include Directories**, add the JDK's `include` and `include\win32` folders and the MS-MPI SDK's `Include` folder. These provide `jni.h`, `jni_md.h`, and `mpi.h`.
+
+4. Under **Linker → General → Additional Library Directories**, add the SDK library directory for your build architecture, such as `Lib\x64`. Under **Linker → Input → Additional Dependencies**, add `msmpi.lib`.
