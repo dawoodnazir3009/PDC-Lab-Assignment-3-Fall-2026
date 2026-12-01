@@ -28,3 +28,7 @@ Point-to-point communication involves a sender and receiver. A collective operat
 
 
 Use `HelloWorld.java` from Q1 as a reference for initialization, rank, size, and finalization. Write your own `Q3/src/PingPong.java` with a `PingPong` class and a `main` method.
+
+
+1. Initialize MPI and check that the world size is 2. If it differs, have rank 0 print a message and let all ranks finalize without exchanging messages.
+
