@@ -47,3 +47,11 @@ The first exchange sends 0 and returns 1. The last exchange sends 9 and returns 
 ## Run and capture evidence
 
 For Eclipse, create a Q3 Java project with `mpj.jar` on the build path and use a two-rank `multicore` launch configuration with `PingPong` as the main class. To run from PowerShell instead, start in the assignment folder after creating the Java file.
+
+
+
+```powershell
+javac -cp "$env:MPJ_HOME\lib\mpj.jar" -d .\Q3\bin .\Q3\src\PingPong.java
+Set-Location .\Q3\bin
+mpjrun.bat -np 2 -dev multicore PingPong
+```
