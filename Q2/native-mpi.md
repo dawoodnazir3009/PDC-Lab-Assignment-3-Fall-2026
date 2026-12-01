@@ -10,3 +10,7 @@
 
 
 ## Visual Studio build
+
+
+
+1. Install the Visual Studio C++ desktop workload, a JDK, the MS-MPI SDK, and the MS-MPI runtime. Use matching architectures for the DLL, JDK, and MPI libraries.
