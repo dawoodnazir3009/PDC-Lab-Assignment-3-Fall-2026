@@ -30,3 +30,8 @@ The Windows daemon script operates on the local host. On a Windows cluster, run 
 
 ## JVM settings and application arguments
 `-Xms64m` sets the initial Java heap and `-Xmx256m` sets the maximum. Put JVM options before the main class name. Put application arguments such as `q2-demo` after it. Save the array returned by `MPI.Init(args)` to read those arguments in Java. Your current `HelloWorld` discards that array, so the terminal output confirms rank execution only.
+
+
+
+
+## Logging
