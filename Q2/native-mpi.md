@@ -1,3 +1,9 @@
 ﻿
 # Communication Devices and Native MPI
 
+
+| Device | How it communicates |
+| --- | --- |
+| `niodev` | Uses Java NIO TCP sockets to exchange messages between ranks. |
+| `hybdev` | Runs ranks as threads within each node's JVM. Local traffic uses shared memory, while traffic between nodes uses the network. |
+| `native` | Uses a JNI wrapper to pass MPI operations from Java to a native MPI implementation such as MS-MPI. |
