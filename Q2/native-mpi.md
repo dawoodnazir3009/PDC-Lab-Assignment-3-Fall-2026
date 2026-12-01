@@ -24,3 +24,5 @@
 
 
 6. Build the project and copy the resulting `nativempjdev.dll` to `C:\mpj\lib` on each participating Windows host. The native launch script uses `mpiexec` and sets Java's library search path to this folder.
+
+The installed Windows guide is at `C:\mpj\doc\windowsguide.pdf`.
