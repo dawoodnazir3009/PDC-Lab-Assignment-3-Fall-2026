@@ -24,3 +24,7 @@ Point-to-point communication involves a sender and receiver. A collective operat
 - `MPI_COMM_NULL` is the null communicator handle. It has no usable group of ranks.
 
 ## Implement the exchange
+
+
+
+Use `HelloWorld.java` from Q1 as a reference for initialization, rank, size, and finalization. Write your own `Q3/src/PingPong.java` with a `PingPong` class and a `main` method.
