@@ -1,1 +1,3 @@
-﻿## Q4 - Scatter and Gather
+﻿# Question 4 Scatter and Gather
+
+## How the data moves
